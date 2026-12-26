@@ -1,6 +1,9 @@
+[Python projects](https://github.com/satyamkumar68/satyamkumar68/blob/main/LEARNING.md) &nbsp; / &nbsp; Language processing
+
 # Coffee Shop Chatbot
 
-A simple, interactive, rule-based chatbot written in Python. This bot uses regular expressions for pattern matching to detect conversational intents and answer frequently asked questions about a fictional Coffee Shop.
+Ask about opening hours, Wi-Fi or the menu. [The Python script](chatbot.py) matches patterns against a small FAQ and records the conversation locally.
+
 
 ## Features
 
@@ -54,3 +57,4 @@ Bot: Goodbye!
 - `get_kb_answer()`: Matches user queries against the Coffee Shop Knowledge Base.
 - `generate_response()`: Routes the input to check the KB first, then the intents, and returns a fallback if nothing is found.
 - `log_conversation()`: Safely appends the chat history to a CSV file.
+
